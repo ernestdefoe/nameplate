@@ -2,8 +2,8 @@
 
 namespace ErnestDefoe\Nameplate\Likes;
 
-use Illuminate\Contracts\Cache\Repository as Cache;
 use Flarum\Post\Post;
+use Illuminate\Contracts\Cache\Repository as Cache;
 
 /**
  * How many likes a member's posts have received, for the panel beside their

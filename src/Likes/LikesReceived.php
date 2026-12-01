@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Nameplate\Likes;
+namespace ErnestDefoe\Nameplate\Likes;
 
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Flarum\Post\Post;

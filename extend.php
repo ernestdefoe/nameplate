@@ -1,7 +1,7 @@
 <?php
 
-use Ernestdefoe\Nameplate\Api\UserFields;
-use Ernestdefoe\Nameplate\Likes\ForgetOnLike;
+use ErnestDefoe\Nameplate\Api\UserFields;
+use ErnestDefoe\Nameplate\Likes\ForgetOnLike;
 use Flarum\Api\Resource\UserResource;
 use Flarum\Extend;
 
@@ -52,7 +52,7 @@ $extenders = [
 $extenders[] = (new Extend\Conditional())
     ->whenExtensionEnabled('flarum-likes', fn () => [
         (new Extend\ServiceProvider())
-            ->register(\Ernestdefoe\Nameplate\NameplateServiceProvider::class),
+            ->register(\ErnestDefoe\Nameplate\NameplateServiceProvider::class),
 
         (new Extend\ApiResource(UserResource::class))
             ->fields(UserFields::class),

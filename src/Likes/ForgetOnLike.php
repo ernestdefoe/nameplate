@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Nameplate\Likes;
+namespace ErnestDefoe\Nameplate\Likes;
 
 /** A like or an unlike changes the author's total, so their cached count goes. */
 class ForgetOnLike

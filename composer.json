@@ -33,12 +33,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Nameplate\\": "src/"
-        }
+            "ErnestDefoe\\Nameplate\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Nameplate\\Tests\\": "tests/"
+            "ErnestDefoe\\Nameplate\\Tests\\": "tests/"
         }
     },
     "extra": {

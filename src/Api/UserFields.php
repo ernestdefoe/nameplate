@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Nameplate\Api;
+namespace ErnestDefoe\Nameplate\Api;
 
-use Ernestdefoe\Nameplate\Likes\LikesReceived;
+use ErnestDefoe\Nameplate\Likes\LikesReceived;
 use Flarum\Api\Schema\Attribute;
 use Flarum\Settings\SettingsRepositoryInterface;
 

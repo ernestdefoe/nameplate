@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Nameplate;
+namespace ErnestDefoe\Nameplate;
 
-use Ernestdefoe\Nameplate\Likes\LikesReceived;
+use ErnestDefoe\Nameplate\Likes\LikesReceived;
 use Flarum\Foundation\AbstractServiceProvider;
 
 class NameplateServiceProvider extends AbstractServiceProvider

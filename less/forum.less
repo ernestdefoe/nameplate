@@ -113,14 +113,21 @@
   }
 }
 
-// The one-line form, under the author's name.
+// The one-line form, under the author's name. Inline, not a flex box: it
+// starts after the name, and as a flex box it took the header's full width
+// from there, so a long line ran past the edge of a phone instead of wrapping.
 .Nameplate-line {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 10px;
+  display: inline;
   font-size: 0.78rem;
+  line-height: 1.9;
   color: var(--muted-color);
+
+  > * {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    margin-right: 10px;
+  }
 
   .Nameplate-rank {
     font-size: 0.68rem;
@@ -137,4 +144,57 @@
 // asked not to see signatures at all.
 .CommentPost.Nameplate--noSignature .Post-signature {
   display: none;
+}
+
+// FoF Social Profile's links, as small icons. Colored explicitly, behind an
+// id-weight prefix, so a theme that recolors links (Bespoke's light mode
+// matches `:root:not([data-theme^="dark"]) a:not(.Button)`) can't reach them.
+.Nameplate-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1px;
+  margin-top: 8px;
+}
+
+html:not(#x-hi) .Nameplate-socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  color: var(--muted-color);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text-color);
+    background: var(--control-bg);
+    text-decoration: none;
+  }
+}
+
+.Nameplate-socialFavicon {
+  width: 15px;
+  height: 15px;
+  border-radius: 2px;
+}
+
+.Nameplate-socialLink--grey .Nameplate-socialFavicon {
+  filter: grayscale(1);
+}
+
+// In the one-line form each icon sits in the line on its own, so a phone
+// wraps them one at a time instead of pushing the whole group off the edge.
+.Nameplate-line .Nameplate-social {
+  display: contents;
+}
+
+html:not(#x-hi) .Nameplate-line .Nameplate-socialLink {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+  font-size: 0.85rem;
 }

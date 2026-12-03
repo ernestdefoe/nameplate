@@ -32,6 +32,18 @@ export default [
     .setting(toggle('show_likes', true), 50)
     .setting(toggle('show_best_answers', true), 40)
     .setting(toggle('show_joined'), 30)
+    .setting(toggle('show_social', true), 26)
+    .setting(
+      () => ({
+        setting: 'ernestdefoe-nameplate.social_max',
+        type: 'number',
+        label: t('social_max'),
+        help: t('social_max_help'),
+        min: 1,
+        max: 20,
+      }),
+      25
+    )
     .customSetting(heading('signatures_heading'), 20)
     .setting(toggle('signature_once', true), 10),
 ];

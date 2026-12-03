@@ -10,6 +10,7 @@ import type User from 'flarum/common/models/User';
 import type Group from 'flarum/common/models/Group';
 import type Post from 'flarum/common/models/Post';
 import type ItemList from 'flarum/common/utils/ItemList';
+import social from './social';
 
 type Fact = { key: string; icon: string; label: Mithril.Children; value: string };
 type RenownModules = { Insignia: any; Emblem: any; names: { levelLabel(level: number): string; tierName(tier: number): string } };
@@ -119,7 +120,8 @@ function panel(user: User) {
   const list = facts(user);
   const rankList = on('nameplateRank') ? ranks(user) : [];
   const climb = renown(user);
-  if (!list.length && !rankList.length && !climb) return null;
+  const links = social(user);
+  if (!list.length && !rankList.length && !climb && !links) return null;
 
   return (
     <div className="Nameplate">
@@ -135,6 +137,7 @@ function panel(user: User) {
           ))}
         </dl>
       ) : null}
+      {links}
     </div>
   );
 }
@@ -146,7 +149,8 @@ function panel(user: User) {
 function line(user: User) {
   const list = facts(user);
   const rankList = on('nameplateRank') ? ranks(user) : [];
-  if (!list.length && !rankList.length) return null;
+  const links = social(user);
+  if (!list.length && !rankList.length && !links) return null;
 
   return (
     <span className="Nameplate-line">
@@ -156,6 +160,7 @@ function line(user: User) {
           <Icon name={f.icon} /> {f.value}
         </span>
       ))}
+      {links}
     </span>
   );
 }

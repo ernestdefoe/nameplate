@@ -14,6 +14,7 @@ Under each author's avatar:
 - **Posts** and, if you want it, **discussions**.
 - **Likes received**, with [Flarum Likes](https://github.com/flarum/likes).
 - **Best answers**, with [FoF Best Answer](https://github.com/FriendsOfFlarum/best-answer), for members who have any.
+- **Social links**, with [FoF Social Profile](https://github.com/FriendsOfFlarum/socialprofile): the member's profile links as small icons, to readers FoF's own permissions let see them, up to a number you choose.
 - **Join date.**
 
 On a phone there's no side column, so the same details sit in one line beside the author's name, wrapping onto a second line when there's a lot to show:
@@ -36,7 +37,8 @@ Admin → Nameplate:
 ![Nameplate's settings](screenshots/settings.png)
 
 - **Layout:** a panel under the avatar (a line on phones), or one line under the name everywhere
-- **Show:** rank, Renown rank, post count, discussion count, likes received, best answers and join date, each on or off
+- **Show:** rank, Renown rank, post count, discussion count, likes received, best answers, join date and social links, each on or off
+- **Most social links to show:** 5 unless you change it (1 to 20)
 - **Signatures:** once per discussion
 
 It uses your theme's own colours, so it fits the default theme, Bespoke and others without styling.
@@ -44,7 +46,7 @@ It uses your theme's own colours, so it fits the default theme, Bespoke and othe
 ## Good to know
 
 - **No extra load per post.** Post counts, join dates and groups already arrive with every post. Likes received is the one figure that needs counting, so it's cached for each member and refreshed whenever one of their posts is liked or unliked.
-- **Optional extensions stay optional.** Likes, best answers, signatures and Renown only appear when those extensions are installed; nothing breaks without them.
+- **Optional extensions stay optional.** Likes, best answers, signatures, social links and Renown only appear when those extensions are installed; nothing breaks without them.
 
 ## Installation
 

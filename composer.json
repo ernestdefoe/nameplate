@@ -29,7 +29,8 @@
         "flarum/likes": "Shows how many likes a member's posts have received.",
         "fof/best-answer": "Shows how many of a member's posts were chosen as the best answer.",
         "fof/signature": "Nameplate adds 'hide signatures' for members and 'once per page' for admins.",
-        "ernestdefoe/renown": "Shows a member's Renown insignia, rank and level at the top of their panel."
+        "ernestdefoe/renown": "Shows a member's Renown insignia, rank and level at the top of their panel.",
+        "fof/socialprofile": "Shows the member's social profile links in their panel."
     },
     "autoload": {
         "psr-4": {
@@ -55,14 +56,16 @@
                 "flarum/likes",
                 "fof/best-answer",
                 "fof/signature",
-                "ernestdefoe/renown"
+                "ernestdefoe/renown",
+                "fof/socialprofile"
             ]
         }
     },
     "require-dev": {
         "flarum/likes": "^2.0",
         "flarum/phpstan": "^2.0",
-        "flarum/testing": "^2.0"
+        "flarum/testing": "^2.0",
+        "fof/socialprofile": "^2.0"
     },
     "scripts": {
         "test": [
